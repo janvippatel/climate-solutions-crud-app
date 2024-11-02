@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="winter">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="/css/tailwind.css"> 
+    <link rel="stylesheet" href="/css/main.css?v=1.1"> 
+
+    
+    <title>Project</title>
+</head>
+<body class="bg-white">
+
+    
+    <%- include('partials/navbar', { page: '/about' }) %>
+
+
+    <main class="container mx-auto p-5">
+
+        <div class="hero bg-white bg-base-200 rounded-lg p-6">
+            <div class="hero-content text-center">
+                <div class="max-w-lg">
+            <h1 class="text-5xl font-bold pb-4 mb-4"><%= project.title %></h1>
+            <p class="pb-4">Below, you will find detailed information about the project: <%= project.title %></p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start project-details">
+            <!-- Left column: Image -->
+            <img class="w-full rounded-lg mr-6" src="<%= project.feature_img_url %>" alt="<%= project.title %> image" />
+            
+            <!-- Right column: Text content -->
+            <div>
+                <p><%= project.intro_short %></p>
+                <br>
+                <p ><strong>Impact:</strong> <br> <br><%= project.impact %></p>
+                <br>
+                <p><strong>More Information:</strong>
+                <a href="<%= project.original_source_url %>" target="_blank" class="text-black underline"><%= project.original_source_url %></a>
+                </p>
+                <br>
+                <!-- Quote Section -->
+                <blockquote id="quote" class="mt-4 italic">"Loading quote..."</blockquote>
+                <cite id="author" class="block text-right text-sm text-gray-500"></cite>
+                
+                <!-- Back link -->
+                <br><br>
+                <a class="btn btn-primary btn-sm" href="#" onclick="history.back(); return false;" class="text-blue-500 underline">Back</a>
+            </div>
+        </div>
+        
+
+        <script>
+            document.addEventListener("DOMContentLoaded", () => {
+                fetch("https://dummyjson.com/quotes/random")
+                    .then(response => response.json())
+                    .then(data => {
+                        document.getElementById("quote").textContent = `"${data.quote}"`;
+                        document.getElementById("author").textContent = `- ${data.author}`;
+                    })
+                    .catch(error => {
+                        console.error("Error fetching quote:", error);
+                        document.getElementById("quote").textContent = "Error loading quote.";
+                    });
+            });
+        </script>
+
+        
+    </main>
+
+    
+</body>
+</html>

@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional: Import daisyUI components */
+/* @import "daisyui"; */
+
+/* Optional: Custom styles can be added below */

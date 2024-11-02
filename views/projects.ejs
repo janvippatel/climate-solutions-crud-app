@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/tailwind.css"> 
+    <link rel="stylesheet" href="/css/main.css">
+
+    <title>projects</title>
+    
+</head>
+<body class="btn-ghost">
+    <%- include("partials/navbar", { page: "/solutions/projects" }) %>
+
+
+
+    <main class="container mx-auto p-5">
+        <!-- Hero Section -->
+        <div class="hero bg-base-200 rounded-lg p-6">
+            <div class="hero-content text-center">
+                <div class="max-w-md">
+                    <h1 class="text-5xl font-bold">Projects</h1>
+                    <p class="py-6">All the projects in the database!</p>
+                    <br><br>
+                    <div class="filters">
+                      <a href="/solutions/projects?sector=Industry" class="btn btn-primary">Industry</a>
+                      <a href="/solutions/projects?sector=Transportation" class="btn btn-primary">Transportation</a>
+                      <a href="/solutions/projects?sector=Electricity" class="btn btn-primary">Electricity</a>
+                      <!-- Add other sectors as needed -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        
+
+        <div class="content">
+            <table class="table table-zebra">
+              <br>
+              <tbody>
+                <% projects.forEach(project => { %>
+                  <tr>
+                    <td><%= project.title %></td>
+                    <td>
+                      <a  href="/solutions/projects?sector=<%= project.sector %>" class="btn mt-2 btn-xs">
+                        <%= project.sector %>
+                      </a>
+                    </td>
+                    <td><%= project.summary_short %></td>
+                    <td>
+                      <a class="btn btn-xs" href="/solutions/projects/<%= project.id %>">Details</a>
+                    </td>
+                  </tr>
+                <% }) %>
+              </tbody>
+            </table>
+        </div>
+          
+
+    </main>
+
+    
+</body>
+</html>

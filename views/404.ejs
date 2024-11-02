@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/main.css">
+
+    <title>404 - Climate Solutions</title>
+</head>
+<body class="bg-white">
+
+       
+    <%- include('partials/navbar', { page: '/solutions/projects' }) %>
+
+
+    <main class="container mx-auto p-5">
+        <!-- Hero Section -->
+        <div class="hero bg-base-200 min-h-screen flex items-center justify-center">
+            <div class="hero-content text-center">
+                <div class="max-w-md">
+                    <h1 class="text-5xl font-bold">404 - Page Not Found</h1>
+                    <p class="py-6"><%=message%></p>
+                    <a href="/" class="inline-block px-4 py-2 bg-blue-500 text-white font-semibold rounded hover:bg-blue-600">Go Back Home</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    
+</body>
+</html>

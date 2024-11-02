@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="winter">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    
+    
+    <link rel="stylesheet" href="/css/tailwind.css"> 
+    <link rel="stylesheet" href="/css/main.css?v=1.1"> 
+
+    
+    <title>About - Climate Solutions</title>
+</head>
+<body class="bg-gray-200">
+
+    <%- include('partials/navbar', { page: '/about' }) %>
+
+
+    <main class="container mx-auto p-5">
+        <!-- Hero Section -->
+        <div class="hero btn-ghost bg-base-200 rounded-lg p-6">
+            <div class="hero-content text-center">
+                <div class="max-w-md">
+                    <h1 class="text-5xl font-bold">About</h1>
+                    <p class="py-6">All about me and my interests.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- About Content -->
+        <div class="container mx-auto max-w-6xl grid grid-cols-1 md:grid-cols-2 gap-4 p-5">
+            <!-- Left Column: Image -->
+            <div class="flex justify-center items-center">
+                <img src="https://getwallpapers.com/wallpaper/full/c/5/1/369902.jpg" alt="About Me" class="rounded-lg shadow-lg w-full md:w-3/4" />
+            </div>
+            
+            <div class="flex flex-col justify-center">
+                <h2 class="text-2xl font-bold mb-4">Hi, I'm <b>Janvi Patel!</b></h2>
+                <p>I am currently pursuing a Bachelor's degree in Software Development. I am a night owl who finds inspiration in the tranquility of the mountains while coding my way through life’s challenges.</p>
+            </div>
+        </div>
+    </main>
+
+    
+</body>
+</html>

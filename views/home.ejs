@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="autumn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="/css/tailwind.css"> 
+    
+    <link rel="stylesheet" href="/css/main.css">
+
+    <title>Climate Solutions</title>
+
+    
+</head>
+<body class="bg-gray-200">
+    <%- include('partials/navbar', { page: '/' }) %>
+
+    
+    
+
+
+    <main class="container mx-auto p-5">
+        <!-- Hero Section -->
+        <div class="hero bg-gray-200 bg-base-200 rounded-lg p-6">
+            <div class="hero-content text-center">
+                <div class="max-w-xs">
+                    <h1 class="text-5xl font-bold text-blue-600">Explore Our Projects</h1>
+                    <p class="py-6">
+                        Discover innovative solutions to combat climate change and make a difference!
+                    </p>
+                    <a href="/solutions/projects" class="btn btn-primary">Get Started</a>
+                </div>
+            </div>
+        </div>
+        
+
+        <!-- Projects Grid -->
+        <div class="container mx-auto max-w-6xl">
+            <div class="grid md:grid-cols-3 gap-4">
+                <div class="border-2"></div>
+            </div>
+            <div class="grid  md:grid-cols-3 gap-4">
+                
+
+                <div class="card  bg-base-100 shadow-xl">
+                    <figure>
+                        <img class="w-full" src="https://drawdown.org/sites/default/files/solutions/solution_farmlandrestoration01.jpg" alt="Project 1 Image" />
+                    </figure>
+                    <div class="card-body">
+                        <h2 class="card-title">Abandoned Farmland Restoration</h2>
+                        <p>Restoration can bring degraded farmland back into productivity and sequester carbon in the process.</p>
+                        <div class="card-actions justify-end">
+                            <a href="/solutions/projects/1" class="btn btn-primary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Card 2 -->
+                <div class="card w-96 bg-base-100 shadow-xl">
+                    <figure>
+                        <img class="w-full" src="https://drawdown.org/sites/default/files/solutions/solution_geothermal01.jpg" alt="Project 2 Image" />
+                    </figure>
+                    <div class="card-body">
+                        <h2 class="card-title">Geothermal Power</h2>
+                        <p>Steamy hot water from underground reservoirs is the fuel for geothermal power. It can be piped to the surface to drive turbines that produce electricity without pollution.</p>
+                        <div class="card-actions justify-end">
+                            <a href="/solutions/projects/24" class="btn btn-primary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Card 3 -->
+                <div class="card w-96 bg-base-100 shadow-xl">
+                    <figure>
+                        <img class="w-full" src="https://drawdown.org/sites/default/files/solutions2020/solution_electric_bicycles.jpg" alt="Project 3 Image" />
+                    </figure>
+                    <div class="card-body">
+                        <h2 class="card-title">Electric Bicycles</h2>
+                        <p>Battery-powered motors can boost the use of bicycles, reducing greenhouse gas emissions from cars.</p>
+                        <div class="card-actions justify-end">
+                            <a href="/solutions/projects/3" class="btn btn-primary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    
+</body>
+</html>
