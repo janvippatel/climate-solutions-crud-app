@@ -43,7 +43,10 @@
                     <td><%= project.title %></td>
                     <td>
                       <a  href="/solutions/projects?sector=<%= project.sector %>" class="btn mt-2 btn-xs">
-                        <%= project.sector %>
+                        
+                        
+                        <p><%= project.Sector ? project.Sector.sector_name : "No Sector" %></p>
+
                       </a>
                     </td>
                     <td><%= project.summary_short %></td>
