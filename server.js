@@ -42,25 +42,25 @@ sequelize
     console.log('Unable to connect to the database:', err);
   });
 
-const Project = sequelize.define('Project', {
-  title: Sequelize.STRING,
-  description: Sequelize.TEXT,
-});
+// const Project = sequelize.define('Project', {
+//   title: Sequelize.STRING,
+//   description: Sequelize.TEXT,
+// });
 
-sequelize.sync().then(() => {
-  // create a new "Project" and add it to the database
-  Project.create({
-    title: 'Project1',
-    description: 'First Project',
-  })
-    .then((project) => {
-      // you can now access the newly created Project via the variable project
-      console.log('success!');
-    })
-    .catch((error) => {
-      console.log('something went wrong!');
-    });
-});
+// sequelize.sync().then(() => {
+//   // create a new "Project" and add it to the database
+//   Project.create({
+//     title: 'Project1',
+//     description: 'First Project',
+//   })
+//     .then((project) => {
+//       // you can now access the newly created Project via the variable project
+//       console.log('success!');
+//     })
+//     .catch((error) => {
+//       console.log('something went wrong!');
+//     });
+// });
 const path = require('path'); // to help with file paths
 const projectData = require("./modules/projects"); // Make sure this points to the correct module
 const { deleteProject, getProjectById, getAllSectors, editProject } = require('./modules/projects');
